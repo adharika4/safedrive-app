@@ -1,64 +1,28 @@
+# SafeDrive — Real-Time Driver Drowsiness Detection
 
-# 🚗 SafeDrive – Real-Time Driver Drowsiness Detection
+SafeDrive is a driver-monitoring application developed as a full-stack project. The intended system combines camera-frame processing, a MobileNetV2-based classifier, a Flask REST API, and a Next.js interface with audio alerts for sustained drowsiness predictions.
 
-SafeDrive is an AI-powered driver safety system that detects real-time drowsiness using **CNN + MobileNetV2**, alerts the driver using an audio alarm, and provides a clean web interface built with **Next.js + TypeScript**.
+## Intended system components
 
----
+- **Computer vision:** MobileNetV2-based classification of drowsy and non-drowsy eye states.
+- **Frontend:** Next.js, React, and TypeScript interface for camera preview and detection controls.
+- **Backend:** Flask REST API for image-frame inference.
+- **Alerting:** consecutive-frame checks and audio alerts to reduce reactions to isolated predictions.
 
-## ⭐ Features
+## Technology
 
-### 🎥 1. Real-Time Drowsiness Detection  
-Uses your webcam, captures frames live, preprocesses them to 224×224, and sends them to a Flask-based ML backend.
+Next.js · React · TypeScript · Flask · Python · TensorFlow / Keras · MobileNetV2
 
-### 🔔 2. Alarm System  
-If the driver is detected as *Drowsy*, a continuous alarm plays.  
-If the driver becomes *Non-Drowsy*, the alarm stops automatically.
+## Repository status
 
-### 🧠 3. Deep Learning Model  
-- MobileNetV2 (Transfer Learning)  
-- Softmax Output:  
-  - `Drowsy`
-  - `Non Drowsy`
-- Trained on **MRL Eye Dataset** + augmented images  
-- Accuracy achieved: **98–99%**
+This GitHub repository currently contains the project overview only. The application source code, Flask backend, trained model files, and a runnable hosted demo are **not present in this repository yet**.
 
-### 🌐 4. Full Frontend in Next.js  
-- Live video preview  
-- Start/stop detection  
-- Emergency contact form  
-- Custom UI using **shadcn/ui**  
-- Alarm audio autoplay permission handled
+The project description and reported test-set results in the resume should be backed by the actual implementation and evaluation artefacts before this repository is shared as a code/demo link.
 
-### 🖥 5. ML Backend (Flask API)  
-- `/predict` endpoint  
-- Accepts base64 images  
-- Returns final prediction  
-- Preprocessing done using `tensorflow.keras.applications.mobilenet_v2.preprocess_input`
+## Repository
+
+[Browse the SafeDrive project repository](https://github.com/adharika4/safedrive-app)
 
 ---
 
-## 🧩 Tech Stack
-
-### **Frontend**
-- Next.js 14
-- React
-- TypeScript
-- shadcn/ui
-- lucide-react icons
-
-### **Backend**
-- Python 3.10+
-- Flask
-- TensorFlow / Keras
-- Pillow
-- NumPy
-
----
-
-
-
-### 1️⃣ Clone the repository
-```sh
-git clone https://github.com/YOUR-USERNAME/safedrive-app.git
-cd safedrive-app
-
+*This README documents the project; it is not a runnable demo.*
